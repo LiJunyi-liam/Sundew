@@ -1,0 +1,77 @@
+[
+  {
+    "filename": "study-settings",
+    "name": "Study Settings",
+    "category": "INPUTS"
+  },
+  {
+    "filename": "sunlight-settings",
+    "name": "Sunlight Settings",
+    "category": "INPUTS"
+  },
+  {
+    "filename": "run-study",
+    "name": "Run Study",
+    "category": "ANALYSIS"
+  },
+  {
+    "filename": "heatmap",
+    "name": "Heatmap",
+    "category": "RESULTS"
+  },
+  {
+    "filename": "inspect-point",
+    "name": "Inspect Point",
+    "category": "RESULTS"
+  },
+  {
+    "filename": "sky-visualisation",
+    "name": "Sky Visualisation",
+    "category": "RESULTS"
+  },
+  {
+    "filename": "result-data",
+    "name": "Result Data",
+    "category": "RESULTS"
+  },
+  {
+    "filename": "baseline",
+    "name": "Baseline",
+    "category": "EXTENSIONS"
+  },
+  {
+    "filename": "compare-designs",
+    "name": "Compare Designs",
+    "category": "EXTENSIONS"
+  },
+  {
+    "filename": "zone-analysis",
+    "name": "Zone Analysis",
+    "category": "EXTENSIONS"
+  },
+  {
+    "filename": "route-analysis",
+    "name": "Route Analysis",
+    "category": "EXTENSIONS"
+  },
+  {
+    "filename": "vegetation-view",
+    "name": "Vegetation View",
+    "category": "EXTENSIONS"
+  },
+  {
+    "filename": "basic-study-panel",
+    "name": "Basic Study Panel",
+    "category": "INTERFACE"
+  },
+  {
+    "filename": "extension-study-panel",
+    "name": "Extension Study Panel",
+    "category": "INTERFACE"
+  },
+  {
+    "filename": "export-results",
+    "name": "Export Results",
+    "category": "EXPORT"
+  }
+]

@@ -1,0 +1,24 @@
+Sundew 0.2.3 - terrain heatmaps and export
+
+Building exclusion retains local obstacle heights while clipping the footprint
+to each sampling cell. A building entirely below terrain or an elevated
+structure above the evaluation band no longer excludes the cell merely because
+their XY footprints overlap. Separate obstacles keep separate height ranges.
+Actual building interiors and partial cell overlaps remain excluded.
+
+The check conservatively compares each cell's terrain/evaluation height band
+with each obstacle's local vertical envelope. Complex overlapping levels within
+one joined obstacle mesh should be supplied as separate obstacle meshes.
+
+Heatmap, vegetation, comparison, zone heatmaps and PNG heatmap exports omit
+invalid samples. No crosses or invalid-marker legend are drawn. The previous
+Show invalid input remains in place for GH file compatibility but draws no
+markers. PNG framing uses valid cells. CSV/JSON retain aligned IDs, invalid
+flags and reasons, with missing values represented explicitly.
+
+Existing terrain holes and incomplete cell coverage remain exclusions; this
+update does not fill holes or invent terrain data. Steep/discontinuous terrain
+may still stretch projected grid quads and should be repaired separately.
+
+Restart Rhino after installing all four assemblies, then run the study again.
+Existing cached results were computed using the previous exclusion algorithm.

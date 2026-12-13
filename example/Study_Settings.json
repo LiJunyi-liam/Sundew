@@ -1,0 +1,63 @@
+{
+  "plugin_version": "0.2.2.0",
+  "units": "metres",
+  "site_m": [
+    84,
+    60
+  ],
+  "grid_m": 1,
+  "evaluation_height_m": 1.5,
+  "sky_rays": 512,
+  "method": "Uniform Fibonacci hemisphere directions with cosine weights / standard SVF",
+  "north": "world +Y, rotation 0 degrees",
+  "sun": {
+    "latitude": 37.5666,
+    "longitude": 126.9789,
+    "utc_offset_hours": 9,
+    "start_date": "2026-03-21",
+    "end_date": "2026-03-21",
+    "start_hour": 9,
+    "end_hour": 17,
+    "timestep_minutes": 15,
+    "output": "geometric direct sunlight hours"
+  },
+  "absolute_heatmap_range": [
+    0,
+    1
+  ],
+  "sun_heatmap_range_hours": [
+    0,
+    8
+  ],
+  "comparison_presentation_range": [
+    -0.2,
+    0.2
+  ],
+  "native_default_comparison_range": [
+    -1,
+    1
+  ],
+  "comparison_common_valid_samples": 3272,
+  "invalid_presentation": "Hidden using native Invalid=false on heatmaps; comparison cells filtered by native Valid. All named zones, route stations and inspected samples valid. Invalid records remain internally and in exported CSV/JSON.",
+  "presentation_only_offsets": {
+    "zone_boundary_z_m": 0.02,
+    "route_display_z_m": 1.6
+  },
+  "category_colors_rgb": {
+    "sky": [
+      40,
+      150,
+      235
+    ],
+    "vegetation": [
+      35,
+      175,
+      85
+    ],
+    "opaque": [
+      215,
+      65,
+      55
+    ]
+  }
+}

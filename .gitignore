@@ -1,0 +1,16 @@
+build/
+release/
+*.zip
+*.dll
+*.gha
+*.rhp
+*.pdb
+*.rsp
+*.3dmbak
+__pycache__/
+*.pyc
+tests/latest.txt
+outputs/
+.vs/
+.idea/
+.DS_Store

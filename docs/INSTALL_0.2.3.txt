@@ -1,0 +1,12 @@
+Sundew 0.2.3 installation
+
+Save Grasshopper and Rhino work, then close every Rhino window. Replace these
+four files together in your Grasshopper Libraries/Sundew directory:
+Sundew.Core.dll, Sundew.Display.dll, Sundew.gha, Sundew.Rhino.rhp.
+Reopen Rhino and Grasshopper; run the study again to refresh cached results.
+
+Local automatic updater: Sundew/install-update.ps1 -WaitForRhinoExit
+It waits for Rhino to exit, backs up the four existing files, verifies the
+staged SHA256 hashes and versions, installs all four and verifies their hashes.
+On a copy failure it attempts to restore the backup.
+Check Sundew/build/install-status.txt for COMPLETE before reopening Rhino.

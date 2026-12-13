@@ -1,0 +1,163 @@
+{
+  "volume_m3": {
+    "C": 33960.0, 
+    "B": 33960.0, 
+    "A": 33960
+  }, 
+  "common_valid_count": 3272, 
+  "zones": [
+    {
+      "mean": 0.36664293729341946, 
+      "included": 520, 
+      "valid": 520, 
+      "maximum": 0.4597625732421875, 
+      "minimum": 0.21929168701171875, 
+      "excluded": 0, 
+      "name": "Courtyard"
+    }, 
+    {
+      "mean": 0.44341026306152342, 
+      "included": 100, 
+      "valid": 100, 
+      "maximum": 0.62005996704101562, 
+      "minimum": 0.330108642578125, 
+      "excluded": 0, 
+      "name": "Gateway"
+    }, 
+    {
+      "mean": 0.61554147303104401, 
+      "included": 256, 
+      "valid": 256, 
+      "maximum": 0.8025665283203125, 
+      "minimum": 0.40477752685546875, 
+      "excluded": 0, 
+      "name": "Open plaza"
+    }
+  ], 
+  "version": "0.2.2.0", 
+  "route": {
+    "samples": 102, 
+    "valid": 102, 
+    "maximum": 0.73698806762695312, 
+    "minimum": 0.31079483032226562, 
+    "length_m": 101.0
+  }, 
+  "cache_check": {
+    "before": {
+      "run_counts": {
+        "C": 1, 
+        "A": 1, 
+        "B": 1, 
+        "BV": 1
+      }, 
+      "studies": 31, 
+      "sun_rays": 2274836, 
+      "sky_rays": 54239616
+    }, 
+    "no_retrace": true, 
+    "after": {
+      "run_counts": {
+        "C": 1, 
+        "A": 1, 
+        "B": 1, 
+        "BV": 1
+      }, 
+      "studies": 31, 
+      "sun_rays": 2274836, 
+      "sky_rays": 54239616
+    }
+  }, 
+  "errors": [], 
+  "inspection": {
+    "vegetation": 0.32573318481445312, 
+    "id": 2051, 
+    "query_rhino_id": "25865498-8cb9-4385-abb8-cf7b500d566b", 
+    "combined": 0.66313552856445312, 
+    "benefit": 0.20751190185546875, 
+    "raw_ray_counts": {
+      "sky": 118, 
+      "vegetation": 147, 
+      "opaque": 247
+    }, 
+    "distance_m": 0.20999999999999713, 
+    "sky": 0.33740234375, 
+    "standard_svf": 0.45562362670898438, 
+    "query": [
+      34.659999999999997, 
+      24.390000000000001, 
+      1.5800000000000001
+    ], 
+    "matched": [
+      34.5, 
+      24.5, 
+      1.5
+    ], 
+    "opaque": 0.33686447143554688
+  }, 
+  "options": {
+    "C": {
+      "valid_count": 3372, 
+      "count": 5040, 
+      "mean_common_svf": 0.58007961963383081, 
+      "status": "Completed", 
+      "max_valid_svf": 0.93775558471679688, 
+      "min_valid_svf": 0.14751052856445312, 
+      "sun_available_hours": 8.0, 
+      "invalid_count": 1668, 
+      "difference_vs_A": {
+        "mean": 0.010247284159392191, 
+        "matched": 3272, 
+        "negative": 906, 
+        "min": -0.064056396484375, 
+        "positive": 1574, 
+        "max": 0.19438934326171875
+      }, 
+      "mean_valid_sun_hours": 4.3459371293001183, 
+      "mean_valid_svf": 0.57721897546082634
+    }, 
+    "A": {
+      "valid_count": 3272, 
+      "count": 5040, 
+      "mean_common_svf": 0.56983233547443868, 
+      "status": "Completed", 
+      "max_valid_svf": 0.924957275390625, 
+      "min_valid_svf": 0.17950820922851562, 
+      "sun_available_hours": 8.0, 
+      "invalid_count": 1768, 
+      "mean_valid_sun_hours": 4.0694529339853300, 
+      "mean_valid_svf": 0.56983233547443868
+    }, 
+    "B": {
+      "valid_count": 3372, 
+      "count": 5040, 
+      "mean_common_svf": 0.57651535747686633, 
+      "status": "Completed", 
+      "max_valid_svf": 0.924957275390625, 
+      "min_valid_svf": 0.16917800903320312, 
+      "sun_available_hours": 8.0, 
+      "invalid_count": 1668, 
+      "difference_vs_A": {
+        "mean": 0.0066830220024276773, 
+        "matched": 3272, 
+        "negative": 1331, 
+        "min": -0.017337799072265625, 
+        "positive": 993, 
+        "max": 0.17446136474609375
+      }, 
+      "mean_valid_sun_hours": 4.2057384341637007, 
+      "mean_valid_svf": 0.57256799406004122
+    }, 
+    "BV": {
+      "valid_count": 3372, 
+      "count": 5040, 
+      "mean_common_svf": 0.57651535747686633, 
+      "status": "Completed", 
+      "max_valid_svf": 0.924957275390625, 
+      "min_valid_svf": 0.16917800903320312, 
+      "sun_available_hours": 8.0, 
+      "invalid_count": 1668, 
+      "mean_valid_sun_hours": 4.2057384341637007, 
+      "mean_valid_svf": 0.57256799406004122
+    }
+  }
+}
